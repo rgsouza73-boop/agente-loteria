@@ -2,7 +2,7 @@
 Agente de Conferência de Loteria
 =================================
 Lê jogos ativos (status "X") da planilha Excel, busca os resultados
-na API da Caixa Econômica Federal e envia o resultado por WhatsApp via Twilio.
+na API da Caixa Econômica Federal e envia o resultado por WhatsApp via Evolution API.
 
 Autor: gerado por Claude / Cowork
 """
